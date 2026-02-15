@@ -1,0 +1,87 @@
+{
+    "header": {
+        "collection": "Collection",
+        "catalog": "Catalog",
+        "story": "Our Story",
+        "rituals": "Rituals",
+        "tooltip": "Search"
+    },
+    "hero": {
+        "title": "Illuminate Your Ritual",
+        "subtitle": "Handcrafted candles for moments of serenity.",
+        "cta": "Shop Collection"
+    },
+    "collection": {
+        "sectionTitle": "Curated Collections",
+        "aromatherapy": "Aromatherapy Haven",
+        "celestial": "Celestial Bliss",
+        "mystic": "Mystic Ambiance"
+    },
+    "featured": {
+        "sectionTitle": "Featured Ritual",
+        "title": "Midnight Serenity",
+        "price": "$48.00",
+        "cta": "Add to Ritual",
+        "desc": "A sophisticated blend of smoked amber, night-blooming jasmine, and aged sandalwood. Hand-poured in small batches for the perfect evening atmosphere."
+    },
+    "brandStory": {
+        "title": "Soulful Craftsmanship",
+        "p1": "At Lumina, we believe that a candle is more than just a source of light—it's a vessel for memory, emotion, and tranquility.",
+        "p2": "Each piece is hand-poured in our artisan studio using sustainable soy wax and premium fragrance oils, designed to elevate your daily rituals."
+    },
+    "testimonials": {
+        "title": "Community Voices"
+    },
+    "service": {
+        "delivery": {
+            "title": "Worldwide Delivery",
+            "text": "We ship our handcrafted candles globally, with free shipping on orders over $150."
+        },
+        "packaging": {
+            "title": "Secure Packaging",
+            "text": "Each candle is packed with eco-friendly materials to ensure it arrives in perfect condition."
+        },
+        "support": {
+            "title": "24/7 Support",
+            "text": "Have questions? Chat with our team anytime via Telegram or email for personalized assistance."
+        }
+    },
+    "footer": {
+        "tagline": "Handcrafted soy candles for the modern home. Bringing warmth and intention to your daily rituals.",
+        "shop": "Shop",
+        "shopItems": {
+            "all": "All Candles",
+            "new": "New Arrivals",
+            "gifts": "Gift Sets",
+            "acc": "Accessories"
+        },
+        "support": "Support",
+        "supportItems": {
+            "contact": "Contact Us",
+            "shipping": "Shipping & Returns",
+            "faq": "FAQ",
+            "care": "Candle Care"
+        },
+        "visit": "Visit Us",
+        "address": {
+            "line1": "123 Artisan Way",
+            "line2": "Portland, OR 97204",
+            "email": "hello@lumina.com"
+        },
+        "copyright": "© 2024 Lumina Candles. All rights reserved.",
+        "privacy": "Privacy Policy",
+        "terms": "Terms of Service"
+    },
+    "catalog": {
+        "heroTitle": "All Collections",
+        "heroSubtitle": "Curated scents for every ritual and space.",
+        "filters": {
+            "all": "All",
+            "signature": "Signature",
+            "darkAcademia": "Dark Academia",
+            "spaWellness": "Spa & Wellness",
+            "seasonal": "Seasonal",
+            "fresh": "Fresh"
+        }
+    }
+}

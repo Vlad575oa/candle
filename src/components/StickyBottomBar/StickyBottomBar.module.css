@@ -1,0 +1,75 @@
+.bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 1rem 1.5rem;
+    background: rgba(255, 255, 255, 0.85);
+    /* Frosty white */
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-top: 1px solid rgba(232, 216, 195, 0.4);
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 -4px 20px rgba(44, 31, 26, 0.03);
+    padding-bottom: env(safe-area-inset-bottom, 1rem);
+    /* Safe area for iPhone */
+}
+
+.details {
+    display: flex;
+    flex-direction: column;
+}
+
+.label {
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
+    color: #8C7B70;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.price {
+    font-family: var(--font-serif);
+    font-size: 1.125rem;
+    color: var(--color-chocolate);
+    font-weight: 500;
+}
+
+.button {
+    background-color: var(--color-chocolate);
+    color: var(--color-ivory);
+    padding: 0.75rem 1.5rem;
+    border: none;
+    font-family: var(--font-sans);
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-size: 0.875rem;
+    cursor: pointer;
+    border-radius: 4px;
+    /* Soft rounding */
+    transition: background-color 0.3s ease;
+}
+
+.button:active {
+    background-color: #4A3B32;
+    /* Slightly lighter on press */
+    transform: scale(0.98);
+}
+
+@media (min-width: 768px) {
+    .bar {
+        display: none;
+        /* Hide on desktop if sticky only meant for mobile, or style differently */
+        /* Often convenient to keep but center it or make it floating */
+        max-width: 400px;
+        left: 50%;
+        transform: translateX(-50%);
+        bottom: 2rem;
+        border-radius: 100px;
+        padding: 0.75rem 1.5rem;
+    }
+}
